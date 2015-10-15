@@ -1,4 +1,4 @@
-## Welcome to the Hello-world wiki for MSFR & MCFR “isobreeders”, two especially promising ways to implement a nuclear renaissance.
+### Welcome to the Hello-World wiki for MSFR & MCFR “isobreeders”, two especially promising ways to implement a nuclear renaissance that should give us a fighting chance in correcting Climate Change.
 What does MSFR & MCFR isobreeders and nuclear renaissance have to do with a GitHub Hello-World repository?  Only time will tell! Or, it won't, who knows.  But you will learn and acquire vast amounts of knowledge about stuff you may not know anything about.  And, you will have access to related project code that should be interesting for all you physics geeks or Marvin the Martian fan's.
 
 ***
