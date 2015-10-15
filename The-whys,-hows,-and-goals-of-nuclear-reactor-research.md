@@ -1,6 +1,6 @@
 ## Under Construction
 
-Tidbits to keep you interested!
+Tidbits to keep you interested until I finish.
 
 ***
 
