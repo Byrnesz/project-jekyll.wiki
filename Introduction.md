@@ -1,4 +1,3 @@
-# Introduction
 Why do we need  a nuclear renaissance and how should it be implemented?  To answer this we must first remind ourselves of how important energy is to all of us.
 > “World energy consumption” is the total energy harnessed from every source for all  of mankind’s industrial, technological, agricultural, residential, and recreational needs.  Since it’s the primary power metric of civilization, its magnitude has huge implications for humanity's future social/economic/political prospects, which is why institutions like the USA’s Energy Information Admnistration (EIA) diligently record/publish data and projections like those in Figures 1-3.  Current total world energy consumption is approximately 500E+18 joules/year (J/a)  ~86% of which is derived from fossil fuels .```
 
